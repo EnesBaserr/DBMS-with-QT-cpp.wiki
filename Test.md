@@ -22,7 +22,9 @@ https://github.com/bounswe/bounswe2024group1/issues/133
 * https://github.com/bounswe/bounswe2024group1/pull/297 (Stackoverflow error fix due to mapped entities)
 
 
-### Wiki Doc. For Personal Effort  : 
+### Wiki Doc. For Personal Effort  :
+ 
+* https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts
 
 
 
@@ -30,24 +32,36 @@ https://github.com/bounswe/bounswe2024group1/issues/133
 ### Third Party External & Internal APIs :
 - We have used Wikidata API to send SPARQL queries to retrieve cuisine,dish,foodType of that dishes and ingredients info from Wikidata. Also we have used Apache Sparql Service Library to send query in order to avoid possible encoding errors in query string.
 Reference 🔗 : https://jena.apache.org/documentation/query/
-
-
-
-
+- _**SPARQL Service and Wikidata API Usage Sample Images :**_
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/81dfc34d-fb8f-44f0-8e7a-a5ae5b125d24)
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/797e5e1e-3265-4b9f-8d34-18fc55076ca9)
 
 
 
 - We have used Java Stream API instead of handling objects with for loops which is very common and readable way of handling Lists or Sets.(Stream, filter map etc.)
+- _**Sample Images for Stream API and its usage :**_
 
-Mapping Dish object to DishResponseDto.
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/61551fea-a2fb-40c3-9712-c9ce9050b83d)
 
-DishResponseDto class 
+- _**Mapping Dish object to DishResponseDto.**_
+
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/466bd9d8-1701-4bc7-8767-2e6be0407d90)
+
+
+- _** DishResponseDto class **_
+
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/4286ff42-e759-4eff-9571-e74b84da71ce)
 
 	
 
-Unit Test :        
-Authentication Controller Unit Test 
-JUnit 5 Test for Authentication Controller. Here is the code snippets for AuthenticationController mock test.
+### Unit Test :        
+- _**JUnit 5 Test for Authentication Controller. Here is the code snippets for AuthenticationController mock test.**_
+
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/198a8f49-8bb9-426c-8b8a-a6c8aefda2cd)
+
+![image](https://github.com/EnesBaserr/DBMS-with-QT-cpp/assets/126804052/fa80bce4-5bf0-437d-96df-3d6eea59b447)
+
+
 
 
 
